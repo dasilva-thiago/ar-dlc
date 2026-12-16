@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ArElgin"
+rootProject.name = "ArDLC"
 include(":protocol", ":app")

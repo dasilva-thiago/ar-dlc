@@ -1,4 +1,4 @@
-# Ar Elgin (nome provisório)
+# Ar DLC
 
 App Android que controla por infravermelho o ar-condicionado **Elgin HJFI18C2WC**
 (só frio, controle remoto **YKR-K/001E**), usando o emissor IR do celular.
@@ -12,12 +12,22 @@ App Android que controla por infravermelho o ar-condicionado **Elgin HJFI18C2WC*
 - Um celular **com emissor infravermelho** (comum em Xiaomi, Redmi e POCO). Sem ele, o app
   abre, mas avisa que não consegue enviar nada.
 
+## Baixar
+
+Aponte a câmera do celular para o QR code ou abra o link:
+
+<img src="docs/qr-download.png" alt="QR code para baixar o Ar DLC" width="220">
+
+<https://github.com/dasilva-thiago/ar-dlc/releases/latest/download/ar-dlc.apk>
+
+O link aponta sempre para a versão mais recente.
+
 ## Instalação
 
-1. Baixe o arquivo `.apk` que recebeu.
+1. Baixe o `ar-dlc.apk` pelo link ou QR code acima.
 2. Abra o arquivo no celular. Se o Android pedir, permita "instalar apps desta fonte".
-3. Se você tinha uma versão antiga deste app, **desinstale antes**: a assinatura mudou e o
-   Android não deixa atualizar por cima.
+3. Se você tinha a versão antiga, chamada "Ar Elgin", pode desinstalá-la: o Ar DLC é
+   instalado como um app separado.
 4. Na primeira abertura, o **teste guiado** liga e desliga o ar uma vez para conferir se ele
    responde.
 

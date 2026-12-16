@@ -13,11 +13,11 @@ val keystoreProps = Properties().apply {
 }
 
 android {
-    namespace = "br.thiago.arelgin"
+    namespace = "io.github.dasilvathiago.ardlc"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "br.thiago.arelgin"
+        applicationId = "io.github.dasilvathiago.ardlc"
         minSdk = 24
         targetSdk = 35
         versionCode = 2
