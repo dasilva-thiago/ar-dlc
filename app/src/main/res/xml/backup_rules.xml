@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 ou anterior: nada vai para backup. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="." />
+</full-backup-content>

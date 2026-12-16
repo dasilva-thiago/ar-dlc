@@ -1,11 +1,13 @@
-package br.thiago.arelgin;
+package br.thiago.arelgin.legacy;
 
+// COPIA CONGELADA do ElectraProtocol.java original (v1, sinal confirmado no ar).
+// Usada so como oraculo nos testes. Nao edite.
 /**
  * Protocolo Electra/AUX (controles YKR-*), 13 bytes, LSB primeiro, 38 kHz.
  * Layout baseado em IRremoteESP8266 (ir_Electra.h / ir_Electra.cpp, LGPL-2.1).
  * Cada quadro leva o estado inteiro: modo, temperatura, ventilacao e swing.
  */
-public final class ElectraProtocol {
+public final class LegacyElectraProtocol {
     public static final int FREQ_HZ = 38000;
     public static final int LENGTH = 13;
     public static final int FAN_AUTO = 5, FAN_LOW = 3, FAN_MED = 2, FAN_HIGH = 1;
@@ -16,7 +18,7 @@ public final class ElectraProtocol {
     private static final int HDR_MARK = 9166, HDR_SPACE = 4470, BIT_MARK = 646;
     private static final int ONE_SPACE = 1647, ZERO_SPACE = 547, TAIL_SPACE = 20000;
 
-    private ElectraProtocol() {}
+    private LegacyElectraProtocol() {}
 
     public static byte[] cool(boolean power, int temp, int fan,
                               boolean swingV, boolean swingH, int key) {
